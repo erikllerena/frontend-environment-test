@@ -1,0 +1,31 @@
+.proveedor-section {
+    margin: 1.5rem;
+}
+
+.proveedor-scroll-container {
+    max-height: 400px;
+    /* aquí está el “viewport” */
+    overflow-y: auto;
+    border: 1px solid #eee;
+    background: #fff;
+}
+
+.btn-delete {
+    padding: 0.25rem 0.5rem;
+    border: none;
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+.loading-text {
+    padding: 0.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #555;
+}

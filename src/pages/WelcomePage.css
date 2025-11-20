@@ -1,0 +1,48 @@
+/* src/pages/WelcomePage.css */
+.welcome-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem 1rem;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(11 34 57 / 45%);
+  padding: 2rem 1.5rem 1rem;
+  text-align: center;
+  position: relative;
+}
+
+.welcome-candidato-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.welcome-candidato {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0b2239;
+  object-fit: cover;
+}
+
+.welcome-text {
+  margin: 1.5rem 0;
+  font-size: 1.5rem;
+  color: #555;
+}
+
+.welcome-version-bar {
+  margin: 2rem auto 0;
+  border-radius: 999px;
+  background: #f7f7f7;
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  color: #777;
+  width: 100px;
+}

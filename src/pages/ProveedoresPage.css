@@ -1,0 +1,10 @@
+.proveedores-page {
+    margin: 1.5rem;
+}
+
+.proveedores-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
